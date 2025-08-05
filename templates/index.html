@@ -50,9 +50,9 @@
                 <p id="file-name-label" class="text-center"></p>
                 {% if message %}
                     <p class="text-center">{{ message }}</p>
-                    {% if download_file %}
+                    {% if download_files %}
                         <div class="d-flex flex-column align-items-center">
-                            {% for filename in download_file %}
+                            {% for filename in download_files %}
                                 <a href="{{ url_for('download_file', filename=filename) }}" download="{{ filename }}" class="btn btn-info mt-2">Download {{ filename }}</a>
                             {% endfor %}
                         </div>
