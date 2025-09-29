@@ -135,7 +135,8 @@ def process_excel(input_file_path, output_file_path):
         ("paul@setnaio.com", "29665"),
         ("aybars@setnaio.com", "30297"),
         
-        ("paul@setnaio.com", "")
+        ("paul@setnaio.com", ""),
+        ("viktor.grecukas@setnaio.com", "VOZ")
     ]
 
     txt_files = []
@@ -167,7 +168,7 @@ def process_excel(input_file_path, output_file_path):
      ##special file end       
     for email_value, g_value in email_updates:
         template_sheet["G1"] = g_value
-        if g_value == "":
+        if g_value == "" or g_value=="VOZ":
           for row in range(1, template_sheet.max_row + 1):
             template_sheet[f"T{row}"] = ""  # Sets every cell in column T to an empty string
 
